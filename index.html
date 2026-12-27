@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super SX3 · Els dibuixos de l'SX3 a la tele, al mòbil i a la tauleta</title>
+<meta name="description" content="Aplicació no oficial en català per a Android TV, mòbils i tauletes. Recorda què heu vist i passa sola al capítol següent.">
+<meta property="og:title" content="Super SX3">
+<meta property="og:description" content="Els dibuixos de l'SX3 a la tele, al mòbil i a la tauleta. Aplicació no oficial, en català.">
+<meta property="og:image" content="https://viewtifulorochi-svg.github.io/super-sx3-descarregues/imatges/qui-mira.png">
+<meta name="theme-color" content="#FAF6EE">
+<link rel="icon" href="imatges/icona.png">
+<style>
+@font-face{font-family:Grandstander;src:url(lletres/grandstander.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(lletres/figtree.ttf);font-weight:300 900;font-display:swap}
+:root{--tinta:#1B1424;--suau:#4A3F59;--crema:#FAF6EE;--blanc:#FFFDF8;--lila:#6314D7;--verd:#40D183;--coral:#FD4F62;--groc:#FFCC01;
+--marc:14px 11px 15px 10px/11px 15px 10px 14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--crema);color:var(--tinta);font:500 18px/1.6 Figtree,system-ui,sans-serif}
+.c{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Grandstander,system-ui,sans-serif;font-weight:800;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5.4vw,54px)}
+h2{font-size:clamp(27px,3.6vw,38px);display:inline;background:linear-gradient(var(--sub,var(--lila)) 0 0) 0 100%/100% 5px no-repeat;padding-bottom:5px}
+h3{font-size:22px;margin:34px 0 6px}
+p{margin:14px 0;max-width:66ch}
+a{color:var(--lila);text-underline-offset:3px}
+a:focus-visible{outline:4px solid var(--groc);outline-offset:3px;border-radius:6px}
+img{max-width:100%;height:auto;display:block}
+.marc{border:4px solid var(--tinta);border-radius:var(--marc);background:var(--blanc)}
+.boto{display:inline-block;font:800 21px/1.2 Grandstander,system-ui,sans-serif;color:var(--tinta);background:var(--coral);text-decoration:none;border:4px solid var(--tinta);border-radius:var(--marc);padding:17px 28px 13px}
+.boto:hover{background:var(--groc)}
+header{padding:34px 0 60px}
+.portada{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center}
+.portada .logo{width:210px;margin-bottom:22px}
+.accions{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:26px}
+.petit{font-size:16px;color:var(--suau)}
+section{padding:62px 0}
+.s1{background:#EEF7F2;--sub:var(--verd)}.s2{background:#F2EEFB}.s3{--sub:var(--coral)}.s4{background:#FDF1F3;--sub:var(--coral)}
+.que{display:grid;grid-template-columns:1fr 1fr;gap:4px 48px;margin:26px 0 0;padding:0;list-style:none}
+.que li{padding:13px 0;border-bottom:2px solid #1b142422}
+.que b{display:block;font:700 20px/1.3 Grandstander,system-ui,sans-serif}
+ol{padding:0;margin:22px 0;list-style:none;counter-reset:p;max-width:70ch}
+ol li{counter-increment:p;position:relative;padding:4px 0 14px 58px;min-height:56px}
+ol li:before{content:counter(p);position:absolute;left:0;top:0;width:38px;height:38px;border:3px solid var(--tinta);border-radius:var(--marc);background:var(--verd);font:800 20px/36px Grandstander,sans-serif;text-align:center}
+.duo{display:grid;grid-template-columns:1fr 2.9fr;gap:26px;align-items:center;margin:30px 0}
+.parell{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:30px 0 0}
+.taula{overflow-x:auto}
+table{border-collapse:collapse;width:100%;max-width:760px;font-size:17px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:2px solid #1b142422;vertical-align:top}
+thead th{font:700 18px/1.3 Grandstander,sans-serif}tbody th{font-weight:600}
+.llista{padding-left:22px;max-width:68ch}.llista li{margin:9px 0}
+footer{background:var(--tinta);color:#fff;padding:44px 0;font-size:16px}footer a{color:var(--groc)}
+@media (max-width:800px){body{font-size:17px}.portada,.que,.parell,.duo{grid-template-columns:1fr}.duo .mobil{max-width:230px}section{padding:46px 0}header{padding:24px 0 44px}}
+</style>
+</head>
+<body>
+<header><div class="c portada">
+  <div>
+    <img class="logo" src="imatges/logo.png" alt="Super SX3" width="300" height="205">
+    <h1>Els dibuixos de l'SX3, on ho vau deixar</h1>
+    <p>Per a la tele, el mòbil i la tauleta. Recorda què heu vist, continua al punt exacte i passa sola al capítol següent. Tota en català.</p>
+    <div class="accions"><a class="boto" href="https://github.com/viewtifulorochi-svg/super-sx3-descarregues/releases/latest/download/super-sx3.apk">Baixa l'aplicació</a><a href="#tele">Com s'instal·la</a></div>
+    <p class="petit">APK de 17 MB, gratuït. Per a Android TV i Android 8.0 o posterior.</p>
+  </div>
+  <img class="marc" src="imatges/qui-mira.png" alt="Pantalla «Qui mira?» amb dos perfils">
+</div></header>
+
+<main>
+<section class="s1" id="que"><div class="c">
+  <h2>Què hi trobareu</h2>
+  <ul class="que">
+    <li><b>Continua mirant</b>Amb els capítols vistos marcats i el punt on ho heu deixat.</li>
+    <li><b>Sèries i pel·lícules</b>De la A a la Z, per a petits i per a grans, i per temàtiques.</li>
+    <li><b>Els 12 canals en directe</b>Amb la programació dels propers dies.</li>
+    <li><b>Perfils</b>Fins a sis, cadascun amb el seu historial. Només si en voleu.</li>
+    <li><b>Límit de capítols seguits</b>I sèries amagades, darrere d'un PIN.</li>
+    <li><b>Els vostres vídeos</b>D'una memòria USB o d'una carpeta de la xarxa de casa.</li>
+  </ul>
+</div></section>
+
+<section class="s3" id="tele"><div class="c">
+  <h2>Instal·lació a la tele, des d'un USB</h2>
+  <p>Us cal una tele o un reproductor amb Android TV 8.0 o posterior i una memòria USB.</p>
+  <ol>
+    <li>A l'ordinador, <a href="https://github.com/viewtifulorochi-svg/super-sx3-descarregues/releases/latest/download/super-sx3.apk">baixeu l'aplicació</a> i copieu el fitxer <b>super-sx3.apk</b> a la memòria USB.</li>
+    <li>A la tele, obriu la Play Store i instal·leu un gestor de fitxers que pugui obrir APK, com ara <b>X-plore File Manager</b>.</li>
+    <li>Connecteu la memòria USB, obriu el gestor de fitxers i doneu-li permís per accedir als fitxers.</li>
+    <li>Entreu a la memòria USB i obriu <b>super-sx3.apk</b>.</li>
+    <li>El primer cop, la tele avisarà que no permet instal·lar aplicacions d'aquest origen. Trieu <b>Configuració</b>, activeu el permís per al gestor de fitxers i torneu a obrir l'APK.</li>
+    <li>Premeu <b>Instal·la</b>. Super SX3 apareixerà entre les aplicacions de la tele.</li>
+  </ol>
+  <p class="petit">En acabar podeu treure la memòria USB i desactivar el permís del pas 5. Els noms dels menús poden variar segons la marca.</p>
+  <h3 id="mobil">Al mòbil o a la tauleta</h3>
+  <p>Obriu aquesta pàgina amb el navegador del mòbil, premeu <b>Baixa l'aplicació</b>, obriu el fitxer i, si us ho demana, permeteu que el navegador instal·li aplicacions.</p>
+  <h3 id="actualitzar">Per actualitzar-la</h3>
+  <p>Repetiu els passos amb l'APK nou, sense desinstal·lar l'aplicació. Així es conserven els perfils i l'historial. Les novetats de cada versió són a la <a href="https://github.com/viewtifulorochi-svg/super-sx3-descarregues/releases">llista de versions</a>.</p>
+</div></section>
+
+<section class="s2" id="enviar"><div class="c">
+  <h2>Del mòbil a la tele</h2>
+  <div class="duo"><img class="marc mobil" src="imatges/mobil.png" alt="Al mòbil: «On ho vols veure?»" loading="lazy"><img class="marc" src="imatges/codi.png" alt="A la tele: el codi de quatre xifres per aparellar una tauleta" loading="lazy"></div>
+  <ol>
+    <li>Obriu Super SX3 a la tele i al mòbil, tots dos a la mateixa wifi.</li>
+    <li>Al mòbil, premeu la icona de la pantalla i trieu la tele.</li>
+    <li>El primer cop, escriviu al mòbil el codi que surt a la tele.</li>
+    <li>Trieu un vídeo. El mòbil passa a ser el comandament.</li>
+  </ol>
+  <p>Si el mòbil no troba la tele, premeu <b>Escriu l'adreça de la tele</b>. La trobareu a la tele, a Opcions → Mòbils i tauletes.</p>
+  <p>Si la tele no té l'aplicació oberta però admet Google Cast, també hi podeu enviar vídeos, amb menys funcions. Aquesta via encara no s'ha provat amb una tele real.</p>
+  <div class="taula"><table>
+    <thead><tr><th></th><th>Super SX3 oberta a la tele</th><th>Google Cast</th></tr></thead>
+    <tbody><tr><th>Vídeos i canals de 3Cat</th><td>Sí</td><td>Sí</td></tr><tr><th>Vídeos vostres aprovats a la tele</th><td>Sí</td><td>No</td></tr><tr><th>Subtítols</th><td>Sí</td><td>No</td></tr><tr><th>On es desa per on aneu</th><td>A la tele</td><td>Al mòbil</td></tr></tbody>
+  </table></div>
+</div></section>
+
+<section class="s4" id="grans"><div class="c">
+  <h2>Opcions per als grans</h2>
+  <p>Un PIN de quatre xifres protegeix les opcions. Des d'allà limiteu els capítols seguits, amagueu sèries, editeu els perfils i afegiu vídeos vostres. Dels vídeos vostres no surt res fins que ho aproveu, títol per títol.</p>
+  <div class="parell"><img class="marc" src="imatges/opcions.png" alt="Pantalla d'opcions" loading="lazy"><img class="marc" src="imatges/perfil.png" alt="Editor de perfils" loading="lazy"></div>
+</div></section>
+
+<section class="s3" id="saber"><div class="c">
+  <h2>Bo de saber</h2>
+  <ul class="llista">
+    <li>Els perfils i l'historial es desen a cada aparell i no se sincronitzen. L'aplicació no té comptes ni servidor propi.</li>
+    <li>Per trobar cartells i sinopsis, envia a Wikidata, a la Viquipèdia i a Cinemeta els títols dels vídeos vostres que heu aprovat. No hi envia els fitxers ni cap dada de qui mira.</li>
+    <li>La connexió entre el mòbil i la tele no va xifrada: feu-la servir a la wifi de casa.</li>
+    <li>Les dades surten d'adreces públiques de 3Cat que poden canviar sense avís. Si un vídeo està protegit o restringit per regió, l'aplicació ho avisa i no intenta saltar-s'ho.</li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="c">
+  <p><b>Projecte personal i no oficial</b>, sense cap relació amb 3Cat ni amb la Corporació Catalana de Mitjans Audiovisuals. Els noms, les marques, les imatges i els vídeos són dels seus propietaris. L'aplicació no allotja cap vídeo: els reprodueix des dels servidors de 3Cat o des dels vostres dispositius.</p>
+  <p>Il·lustracions: Rubber Hose UI, de Justin Finkelman (MIT). Lletres: Grandstander i Figtree (OFL). Fitxes: Wikidata, Viquipèdia, Wikipedia i Cinemeta. Xarxa: smbj (Apache 2.0). Enviament: Google Cast SDK. <a href="https://github.com/viewtifulorochi-svg/super-sx3-descarregues/tree/main/llicencies">Textos de les llicències</a>.</p>
+</div></footer>
+</body>
+</html>
