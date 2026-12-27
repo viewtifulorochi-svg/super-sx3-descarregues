@@ -16,7 +16,6 @@ Aquí hi ha les versions publicades de Super SX3 i la seva pàgina web. Les nove
 
 - [Instal·lar-la a la tele des d'un USB](https://viewtifulorochi-svg.github.io/super-sx3-descarregues/#tele)
 - [Instal·lar-la al mòbil o a la tauleta](https://viewtifulorochi-svg.github.io/super-sx3-descarregues/#mobil)
-- [Enviar vídeos del mòbil a la tele](https://viewtifulorochi-svg.github.io/super-sx3-descarregues/#enviar)
 
 > [!IMPORTANT]
 > Projecte personal i **no oficial**, sense cap relació amb 3Cat ni amb la Corporació Catalana de Mitjans Audiovisuals. Els noms, les marques, les imatges i els vídeos són dels seus propietaris. L'aplicació no allotja cap vídeo.
